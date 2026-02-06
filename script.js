@@ -58,7 +58,7 @@ document.addEventListener("DOMContentLoaded", function () {
     async function generateExamWithAI(subject, difficulty, questionCount, subjectName, difficultyName) {
         ///////////////////////////////////////////////////////////////////////////////////////////////////////////
         //  ใส่ Key ของ Google Cloud / AI Studio ตรงนี้ gemini นั่นแหละคับ
-        const apiKey = "AIzaSyDeBXHiGYGHEW9OfOdJNcEchHQ_eM8ZePg";
+        const apiKey = "AIzaSyC1oY7bB6MNCoWgrtZi-Z4H3stB_R_fWjQ";
         ///////////////////////////////////////////////////////////////////////////////////////////////////////////
 
         if (apiKey.includes("ใส่-API-KEY") || apiKey.length < 10) {
@@ -250,3 +250,4 @@ themeBtn.addEventListener('click', function () {
         themeLink.setAttribute('href', 'style.css');
     }
 });
+
